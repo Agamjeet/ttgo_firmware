@@ -1,15 +1,15 @@
 {
   "mode": "emoji",
-  "message": "You put so many smiles on my face",
-  "icon": "smile",
+  "message": "I am so happy to spend time with you",
+  "icon": "heart",
   "active": "photo",
   "backgrounds": {
     "message": "",
     "clock": "",
     "animation": "animation-186310af4a2c.jpg",
-    "photo": "photo-2394b329b0d2.jpg"
+    "photo": "photo-45a10ef18a86.jpg"
   },
-  "clockLine": "Date night ???",
-  "photoCaption": "Meditation baby",
+  "clockLine": "puzzle date???",
+  "photoCaption": "missing this",
   "show": 16
 }
